@@ -4,7 +4,7 @@
 
 ## Concepten Bedenken ##
 
-**Ideeeen:
+**Ideeeen:**
 
 - Op basis van films matchen met andere gebruikers
 - Op basis van school kennis bijles kunnen aanbieden. Als de een bijvoorbeeld goed is in wiskunde en slecht is in nederlands en omgekeerd dan kunnen ze elkaar goed aanvullen. 
