@@ -1,10 +1,10 @@
 **Welcome to the Project-Tech wiki!**
 
-# Week 1 - 12-02 #
+# Week 1 - 09-02 #
 
 ## Concepten Bedenken ##
 
-**Ideeeen:**
+**Ideeen**
 
 - Op basis van films matchen met andere gebruikers
 - Op basis van school kennis bijles kunnen aanbieden. Als de een bijvoorbeeld goed is in wiskunde en slecht is in nederlands en omgekeerd dan kunnen ze elkaar goed aanvullen. 
@@ -30,7 +30,7 @@ Wij hebben gekeken naar verschillende coding standards en hebben gekozen om met 
 
 We hebben ervoor gekozen om voor het pokemon ruilen idee te kiezen. Iedereen voelt zich hier geënthousiasmeerd over. Het is een website waarmee de gebruiker opzoek kan gaan naar een kaart die ze graag willen hebben of juist kaarten die ze willen ruilen omdat ze deze dubbel hebben. 
 
-**Functies:**
+### Functie ###
 
 
 Login: 
@@ -53,7 +53,7 @@ Matching:
 
 Na feedback te hebben gehad bleek het beter te zijn om nog meer ideeen te bedenken. We moeten meer gaan divergeren en niet gelijk het pokemon idee oppakken. Ook bleek ons pokemon idee niet origineel genoeg te zijn, het is beter als wij verder gaan kijken en meerdere concepten kunnen bedenken.
 
-**Brainstormen**
+### Brainstormen ###
 
 ![mindmap](https://github.com/user-attachments/assets/86e900e4-533b-4ab3-ab5e-3426c52bacc4)
 ![meerideeen](https://github.com/user-attachments/assets/56a7e756-d504-486b-8d6f-9321fca64bdf)
