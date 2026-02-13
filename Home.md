@@ -1,6 +1,6 @@
 **Welcome to the Project-Tech wiki!**
 
-# Week 1 - 12-02 #
+# Week 1 - 09-02 #
 
 ## Concepten Bedenken ##
 
@@ -26,11 +26,11 @@ Wij hebben gekeken naar verschillende coding standards en hebben gekozen om met 
 - Gebruiken jullie issues en een project board?
 - Documenteer de GitHub strategie op jullie wiki
 
-## Lofi concept: ##
+## Lofi concept ##
 
 We hebben ervoor gekozen om voor het pokemon ruilen idee te kiezen. Iedereen voelt zich hier geënthousiasmeerd over. Het is een website waarmee de gebruiker opzoek kan gaan naar een kaart die ze graag willen hebben of juist kaarten die ze willen ruilen omdat ze deze dubbel hebben. 
 
-**Functies:**
+### Functies ###
 
 
 Login: 
@@ -53,4 +53,4 @@ Matching:
 
 Na feedback te hebben gehad bleek het beter te zijn om nog meer ideeen te bedenken. We moeten meer gaan divergeren en niet gelijk het pokemon idee oppakken. Ook bleek ons pokemon idee niet origineel genoeg te zijn, het is beter als wij verder gaan kijken en meerdere concepten kunnen bedenken.
 
-**Brainstormen**
+### Brainstormen ###
