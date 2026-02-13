@@ -25,3 +25,29 @@ Wij hebben gekeken naar verschillende coding standards en hebben gekozen om met 
 - Wanneer hoe vaak gaan jullie je code samenvoegen en merge conflicts oplossen?
 - Gebruiken jullie issues en een project board?
 - Documenteer de GitHub strategie op jullie wiki
+
+## Lofi concept: ##
+
+We hebben ervoor gekozen om voor het pokemon ruilen idee te kiezen. Iedereen voelt zich hier geënthousiasmeerd over. Het is een website waarmee de gebruiker opzoek kan gaan naar een kaart die ze graag willen hebben of juist kaarten die ze willen ruilen omdat ze deze dubbel hebben. 
+
+**Functies:**
+
+
+Login: 
+
+- Gebruikers kunnen een account aanmaken
+- Gebruikers kunnen een account verwijderen
+- Gebruikers kunnen inloggen 
+
+Profiel:
+
+- Gebruikers kunnen kaarten aanbieden.
+- Gebruikers kunnen kaarten op een gewild lijstje plaatsen.
+
+Matching: 
+
+- Gebruikers kunnen elkaar matchen op basis van de kaarten 
+- die ze willen of zoeken. 
+- Gebruikers kunnen filteren op de set of soort.
+- Gebruikers kunnen aanbevolen trades krijgen. 
+
