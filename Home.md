@@ -1,5 +1,3 @@
-**Welcome to the Project-Tech wiki!**
-
 # Week 2 - 09-02 #
 
 ## Concepten Bedenken ##
@@ -58,7 +56,7 @@ Na feedback te hebben gehad bleek het beter te zijn om nog meer ideeen te bedenk
 
 ### Iteratie 2 ###
 
-### Brainstormen ###
+#### Brainstormen ####
 
 We hebben vandaag 13-02 ons eerste idee (pokemon kaarten ruilen) voorgelegd aan Berry. Helaas bleek na de feedback dat dit idee niet goed genoeg was onderbouwd waardoor we toen terug zijn gegaan naar de start blokken. 
 
@@ -73,12 +71,12 @@ Nu dat alle ideeën op papier stonden hebben we sommige samen gevoegd en andere 
 
 ![mindmap](https://github.com/user-attachments/assets/86e900e4-533b-4ab3-ab5e-3426c52bacc4)
 
-Van deze concepten hebben we vervolgens onze drie beste uitgekozen. Deze drie beste ideeën moesten voldoen aan creativiteit, originaliteit en hoe leuk we het vinden om ze uit te werken. Tijdens dit proces kwamen we erachter dat twee van onze drie ideeën erg op elkaar leken waardoor we deze hebben samengevoegd. De uiteindelijke twee ideeën hebben we even kort uitgewerkt om ze vervolgens voor te leggen aan Danny. 
-
-![uitgewerkt](https://github.com/user-attachments/assets/6eb4ab41-247d-4b5c-be69-345594e49cc0)
+Van deze concepten hebben we vervolgens onze drie beste uitgekozen. Deze drie beste ideeën moesten voldoen aan creativiteit, originaliteit en hoe leuk we het vinden om ze uit te werken. Tijdens dit proces kwamen we erachter dat twee van onze drie ideeën erg op elkaar leken waardoor we deze hebben samengevoegd. De uiteindelijke twee ideeën hebben we even kort uitgewerkt om ze vervolgens voor te leggen aan Danny.
+ 
+![uitgewerkt](https://github.com/user-attachments/assets/f045e1e5-f5a0-4b3e-9e9e-e2d9e7597fee)
 
 Na overleg met Danny hebben we ons idee van SkillSwap achtergelaten omdat de connectie met het gebruik van een API ingewikkeld zou kunnen worden. We zijn ons toen gaan focussen  op het Bandleden concept en op een ander concept namelijk het concept van de filmcrew. Dit omdat we als feedback van Danny kregen om een kijkje te nemen naar onze concepten en specifiek naar de filmcrew. 
 
 We hebben ons toen verdiept in de twee concepten en bij beiden besproken wat voor API mogelijkheden er zijn en welke features we zouden willen gebruiken. Op basis van hoe leuk ons de concepten leken en hoe toegankelijk de API’s en features zijn hebben we ervoor gekozen om door te gaan met het Filmcrew concept. 
 
-**FilmCrew Concept:**
+####FilmCrew Concept:####
