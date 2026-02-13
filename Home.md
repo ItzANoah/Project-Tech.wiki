@@ -70,7 +70,7 @@ Nu dat alle ideeën op papier stonden hebben we sommige samen gevoegd en andere 
 
 Van deze concepten hebben we vervolgens onze drie beste uitgekozen. Deze drie beste ideeën moesten voldoen aan creativiteit, originaliteit en hoe leuk we het vinden om ze uit te werken. Tijdens dit proces kwamen we erachter dat twee van onze drie ideeën erg op elkaar leken waardoor we deze hebben samengevoegd. De uiteindelijke twee ideeën hebben we even kort uitgewerkt om ze vervolgens voor te leggen aan Danny. 
 
-![uitgewerkt](https://github.com/user-attachments/assets/6eb4ab41-247d-4b5c-be69-345594e49cc0)
+![uitgewerkt](https://github.com/user-attachments/assets/ad866db8-ba6c-41d2-b959-267d93f6debb)
 
 Na overleg met Danny hebben we ons idee van SkillSwap achtergelaten omdat de connectie met het gebruik van een API ingewikkeld zou kunnen worden. We zijn ons toen gaan focussen  op het Bandleden concept en op een ander concept namelijk het concept van de filmcrew. Dit omdat we als feedback van Danny kregen om een kijkje te nemen naar onze concepten en specifiek naar de filmcrew. 
 
