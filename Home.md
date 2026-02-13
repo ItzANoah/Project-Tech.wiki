@@ -55,7 +55,7 @@ Na feedback te hebben gehad bleek het beter te zijn om nog meer ideeen te bedenk
 
 **Brainstormen**
 
-![mindmap](https://github.com/user-attachments/assets/86e900e4-533b-4ab3-ab5e-3426c52bacc4|width=100)
+![mindmap](https://github.com/user-attachments/assets/86e900e4-533b-4ab3-ab5e-3426c52bacc4)
 ![meerideeen](https://github.com/user-attachments/assets/56a7e756-d504-486b-8d6f-9321fca64bdf)
 ![ideeen](https://github.com/user-attachments/assets/4cb652b3-7c90-4566-b136-ef467d670df5)
 ![uitgewerkt](https://github.com/user-attachments/assets/6eb4ab41-247d-4b5c-be69-345594e49cc0)
