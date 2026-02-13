@@ -51,3 +51,6 @@ Matching:
 - Gebruikers kunnen filteren op de set of soort.
 - Gebruikers kunnen aanbevolen trades krijgen. 
 
+Na feedback te hebben gehad bleek het beter te zijn om nog meer ideeen te bedenken. We moeten meer gaan divergeren en niet gelijk het pokemon idee oppakken. Ook bleek ons pokemon idee niet origineel genoeg te zijn, het is beter als wij verder gaan kijken en meerdere concepten kunnen bedenken.
+
+**Brainstormen**
