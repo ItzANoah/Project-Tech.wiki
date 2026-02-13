@@ -16,3 +16,12 @@
 **Clean Code**
 
 Wij hebben gekeken naar verschillende coding standards en hebben gekozen om met _Clean Code (Ryan McDermott)_ te werken. Hoe de code wordt geschreven voelt voor ons logisch en goed aan en daarom willen we graag deze methode hanteren in ons project.
+
+
+## GitHub strategie ##
+**Opdracht**
+- Bepaal met je team jullie GitHub strategie
+- Hoe ga je om met branches, pull requests en code reviews?
+- Wanneer hoe vaak gaan jullie je code samenvoegen en merge conflicts oplossen?
+- Gebruiken jullie issues en een project board?
+- Documenteer de GitHub strategie op jullie wiki
