@@ -58,16 +58,15 @@ Na feedback te hebben gehad bleek het beter te zijn om nog meer ideeen te bedenk
 We hebben vandaag 13-02 ons eerste idee (pokemon kaarten ruilen) voorgelegd aan Berry. Helaas bleek na de feedback dat dit idee niet goed genoeg was onderbouwd waardoor we toen terug zijn gegaan naar de start blokken. 
 
 Om het process opnieuw te starten hebben we een mindmap gemaakt omtrent “Matching”. 
-
-![mindmap](https://github.com/user-attachments/assets/86e900e4-533b-4ab3-ab5e-3426c52bacc4)
+![meerideeen](https://github.com/user-attachments/assets/56a7e756-d504-486b-8d6f-9321fca64bdf)
 
 Alle Ideeën die we hierbij hebben opgedaan hebben we vervolgens gebruikt om nog verder in te verdiepen.
 
-![meerideeen](https://github.com/user-attachments/assets/56a7e756-d504-486b-8d6f-9321fca64bdf)
+![ideeen](https://github.com/user-attachments/assets/4cb652b3-7c90-4566-b136-ef467d670df5)
 
 Nu dat alle ideeën op papier stonden hebben we sommige samen gevoegd en andere weggelaten om de beste website concepten over te houden.
 
-![ideeen](https://github.com/user-attachments/assets/4cb652b3-7c90-4566-b136-ef467d670df5)
+![mindmap](https://github.com/user-attachments/assets/86e900e4-533b-4ab3-ab5e-3426c52bacc4)
 
 Van deze concepten hebben we vervolgens onze drie beste uitgekozen. Deze drie beste ideeën moesten voldoen aan creativiteit, originaliteit en hoe leuk we het vinden om ze uit te werken. Tijdens dit proces kwamen we erachter dat twee van onze drie ideeën erg op elkaar leken waardoor we deze hebben samengevoegd. De uiteindelijke twee ideeën hebben we even kort uitgewerkt om ze vervolgens voor te leggen aan Danny. 
 
