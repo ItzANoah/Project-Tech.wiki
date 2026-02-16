@@ -79,4 +79,11 @@ Na overleg met Danny hebben we ons idee van SkillSwap achtergelaten omdat de con
 
 We hebben ons toen verdiept in de twee concepten en bij beiden besproken wat voor API mogelijkheden er zijn en welke features we zouden willen gebruiken. Op basis van hoe leuk ons de concepten leken en hoe toegankelijk de API’s en features zijn hebben we ervoor gekozen om door te gaan met het Filmcrew concept. 
 
-#### FilmCrew Concept: ####
+
+
+
+# Week 3 - 16-02 #
+
+
+## FilmCrew Concept ##
+
