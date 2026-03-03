@@ -93,5 +93,8 @@ FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu 
 
 ### Home / matching pagina ###
 
-<img src="https://github.com/user-attachments/assets/49303f38-0f3e-44c8-8ae1-7f48224474b0" alt="matching pagina" width="300"><img width="200" height="1075" alt="matching pagina-1" src="https://github.com/user-attachments/assets/1ac626e3-5406-4b41-ba09-7da36da78495" />
+<img src="https://github.com/user-attachments/assets/49303f38-0f3e-44c8-8ae1-7f48224474b0" alt="matching pagina" width="500">
+
+
+<img width="100" alt="matching pagina-1" src="https://github.com/user-attachments/assets/1ac626e3-5406-4b41-ba09-7da36da78495" />
 
