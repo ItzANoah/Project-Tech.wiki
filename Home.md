@@ -131,6 +131,7 @@ _Wanneer ik:_ Zie dat een film waar ik aan heb gewerkt op de website staat,
 _Dan wil ik:_ deze kunnen toevoegen of "claimen" aan mijn profiel/portfolio
 _Zodat ik:_ Niet handmatig alles aan mijn portfolio hoef toe te voegen.
 
+### Anna Pari
 7.
 _Wanneer ik:_ een crewlid heb die zich op het laatste moment ziek meldt, 
 _Dan wil ik:_ direct kunnen zien welke mensen er nu in de buurt beschikbaar zijn,
@@ -161,6 +162,7 @@ _Wanneer ik:_ in het donker de website bekijk,
 _Dan wil ik:_  een dark mode,
 _Zodat ik:_ de website nog steeds goed kan zien.
 
+### Sarah
 13.
 _Wanneer ik:_ mee wil doen aan een project,
 _Dan wil ik:_ duidelijk zien aan wat ik ga werken,
