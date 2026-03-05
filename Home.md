@@ -100,10 +100,31 @@ FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu 
 <img width="150" alt="matching pagina-1" src="https://github.com/user-attachments/assets/1ac626e3-5406-4b41-ba09-7da36da78495" />
 
 ## Job Stories:
+### Wietse
 1. 
 _Wanneer ik:_ Een profiel aanmaak,
 _Dan wil ik:_ Projecten waar ik aan gewerkt heb kunnen toevoegen,
 _Zodat ik:_ Een portfolio kan opzetten waarmee mensen mij makkelijker kunnen vinden.
+
+2.
+_Wanneer ik:_ Een Account aanmaak,
+_Dan wil ik:_ Weten dat mijn wachtwoord en informatie goed beveiligd wordt opgeslagen,
+_Zodat ik:_ Zeker weet dat mijn account informatie niet door anderen kan worden gezien of misbruikt.
+
+3.
+_Wanneer ik:_ Een persoon bekijk die een potentiele match kan zijn voor mijn project,
+_Dan wil ik:_ Zien waar diegene allemaal aan heeft gewerkt,
+_Zodat ik:_ Zeker weet dat diegene bij mij en mijn project past.
+
+4.
+_Wanneer ik:_ De pagina open,
+_Dan wil ik:_ Snel en overzichtelijk kunnen zien of ik nieuwe matches of meldingen heb,
+_Zodat ik:_ Hierop kan reageren om efficiënter mijn project te gaan plannen.
+
+5.
+_Wanneer ik:_ Zie dat een film waar ik aan heb gewerkt op de website staat, 
+_Dan wil ik:_ Dan wil ik deze kunnen toevoegen of "claimen" aan mijn profiel/portfolio
+_Zodat ik:_ Niet handmatig alles aan mijn portfolio hoef toe te voegen.
 
 
 ## Gebruikers Belangen:
