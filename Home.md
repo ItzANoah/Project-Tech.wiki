@@ -258,8 +258,8 @@ _Data modelling: welke soorten objecten wil je opslaan in de database? Misschien
 
 ### Anna Pari: Detail / profiel pagina ###
 
-<img width="1440" alt="Anna - Detailpagina individueel" src="https://github.com/user-attachments/assets/3e4556e0-05a2-416f-95e5-02f81a72aba8" />
+<img width="500" alt="Anna - Detailpagina individueel" src="https://github.com/user-attachments/assets/3e4556e0-05a2-416f-95e5-02f81a72aba8" />
 
-<img width="1440" alt="Anna - Profielpagina individueel" src="https://github.com/user-attachments/assets/149f35d3-9129-4f00-a0bc-6825cefd333c" />
+<img width="500" alt="Anna - Profielpagina individueel" src="https://github.com/user-attachments/assets/149f35d3-9129-4f00-a0bc-6825cefd333c" />
 
-<img width="1440" alt="Anna - Profielpagina edit" src="https://github.com/user-attachments/assets/6922e58c-7666-4217-a634-39a1669f9f53" />
+<img width="500" alt="Anna - Profielpagina edit" src="https://github.com/user-attachments/assets/6922e58c-7666-4217-a634-39a1669f9f53" />
