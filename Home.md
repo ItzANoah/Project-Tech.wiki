@@ -89,14 +89,16 @@ FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu 
 
 Er zijn verschillende manieren om een match te maken. Een van onze idee is een swipe systeem wat je ook terug ziet in de app Tinder, waarbij gebruikers dan dus door projecten of profielen kunnen gaan swipen. Als ze allebei geïnteresseerd zijn ontstaat er een match. Een andere optie is een systeem gebaseerd op bijvoorbeeld skills en ervaring (dus filteren en sorteren), de website geeft dan aan wie of welke projecten goed bij jou passen. 
 
-<img height="100" alt="Afbeelding tinder swipen" src="https://github.com/user-attachments/assets/28d86684-9c81-4d7f-a812-6f2c145f9457" />
-
-
-### Doelgroep ###
-
+<img height="250" alt="Afbeelding tinder swipen" src="https://github.com/user-attachments/assets/28d86684-9c81-4d7f-a812-6f2c145f9457" />
 
 
 # Week 4 - 02-03 #
+
+## Doelgroep ##
+De doelgroep van FilmCrew zijn mensen die veel bezig zijn met het maken van films, die daarin spelen, edits maken, eigenlijk alles qua wat je aan mensen nodig hebt om een film te maken. Veel van deze mensen werken aan kleine leerzame projecten, korte films of passie projecten. Daarbij kan het lastig zijn om mensen te vinden, het kan bijvoorbeeld zijn dat iemand een goed idee heeft klaar staan voor een film, maar geen geluidsman kan vinden. Andersom kan het ook gebeuren dat iemand graag aan een project wil werken, maar niks kan vinden. Het is daarom belangrijk dat de website het makkelijk maakt om projecten en talenten te vinden. Een swipe idee zoals ze dat doen bij Tinder kan hier al bij helpen, omdat dit snel, simpel en herkenbaar is voor veel mensen. De doelgroep kan zo gemakkelijk door profielen 'bladeren'.
+
+Daarnaast is informatie voor de doelgroep erg belangrijk. Ze willen bijvoorbeeld kunnen zien wat voor project het is, wat voor soort film het uiteindelijk wordt, wie het project geeft en waar diegene al eerder aan heeft gewerkt. Een profiel met ervaring en eerdere projecten helpt om beter te bepalen of iemand goed bij een project past.
+De belangrijkste wens van de doelgroep is dus een website waar ze snel en makkelijk projecten of talent kunnen vinden en waar ze genoeg informatie kunnen vinden of een samenwerking goed kan werken.
 
 ## Gebruikers Belangen
 1. De gebruiker wilt een passende crew vinden op basis van bepaalde filters die aanpassen op zijn of haar project.
@@ -214,10 +216,25 @@ _Dan wil ik:_ dat er een match ontstaat,
 _Zodat ik:_ contact op kan nemen.
 
 **Noah**
+### Conclusie ###
+_Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken._
+
+## Requirements list ##
+_https://cmdmethods.nl/cards/stepping-stones/requirements-list_
+
+## Uitwerken van het concept ##
+
+**Opdracht**
+
+_Zodra je een beeld hebt van de feature die jij wilt ontwikkelen, kun je stilstaan bij de volgende vragen:_
+
+_URL structuur: welke URL’s heeft je component voor de verschillende pagina’s en hoe zijn de URL’s opgebouwd? Met welke routes in Node.js komt dit overeen en zijn er ook route parameters zoals profiel/:gebruikersnaam?_
+
+_Data modelling: welke soorten objecten wil je opslaan in de database? Misschien zijn er meerdere soorten objecten, zoals bijvoorbeeld gebruikers, sportscholen, games, artiesten, katten, fashion-styles etc. Dit zouden verschillende collecties in je database kunnen worden. Welke informatie ga je precies opslaan voor een object? Heeft een gebruiker bijvoorbeeld een naam, of een voornaam en een achternaam? Welke datatypes ga je gebruiken? Een like kan bijvoorbeeld een boolean (true or false) zijn. Is een telefoonnummer een getal of een string? _
 
 
 ## Wireframes ##
-### Home / matching pagina ###
+### Sarah: Home / matching pagina ###
 
 <img src="https://github.com/user-attachments/assets/49303f38-0f3e-44c8-8ae1-7f48224474b0" alt="matching pagina" width="500">
 
