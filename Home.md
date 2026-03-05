@@ -84,6 +84,7 @@ We hebben ons toen verdiept in de twee concepten en bij beiden besproken wat voo
 
 # Week 3 - 16-02 #
 
+# Concept Beschrijving:
 
 ## FilmCrew Concept ##
 FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu een reggisseur bent die een team zoekt, een acteur die met een project wil helpen of een editor, cameraman of geluidsman op zoek naar een leuk project. Op onze site match je gemakkelijk met projecten die bij jouw skills en ambities passen.
@@ -97,4 +98,38 @@ FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu 
 
 
 <img width="150" alt="matching pagina-1" src="https://github.com/user-attachments/assets/1ac626e3-5406-4b41-ba09-7da36da78495" />
+
+## Job Stories:
+1. 
+_Wanneer ik:_ Een profiel aanmaak,
+_Dan wil ik:_ Projecten waar ik aan gewerkt heb kunnen toevoegen,
+_Zodat ik:_ Een portfolio kan opzetten waarmee mensen mij makkelijker kunnen vinden.
+
+
+## Gebruikers Belangen:
+1. De gebruiker wilt een passende crew vinden op basis van bepaalde filters die aanpassen op zijn of haar project.
+2. De gebruiker wilt dit simpel en binnen enkele eenvoudige stappen kunnen doen.
+3. De gebruiker wilt overzichtelijk informatie over wie hij op de website ziet of mee "matched".
+4. De gebruiker wilt kunnen aangeven aan welke films of projecten die heeft meegewerkt om zo een portfolio achtig profiel op te zetten.
+5. De gebruiker wilt direct contact kunnen opnemen met degenen met wie die matched op de website.
+6. De gebruiker wilt duidelijk zien dat de gekozen crew op de juiste data beschikbaar is.
+7. De gebruiker wilt de website ook goed kunnen gebruiken wanneer deze een aandoening of beperking heeft of bijvoorbeeld slechtziend of doof is.
+
+# Technische Analise:
+- upload systeem (portfolio opzetten)
+- Filter systeem (Zoeken naar crew)
+- Matchen.
+- Inloggen.
+- Registreren.
+
+### Libraries:
+- Multer
+- Slug
+- Swiper
+to be continued..
+
+Validator:
+- Bycrypt
+
+
 
