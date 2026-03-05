@@ -84,23 +84,38 @@ We hebben ons toen verdiept in de twee concepten en bij beiden besproken wat voo
 
 # Week 3 - 16-02 #
 
-# Concept Beschrijving:
-
 ## FilmCrew Concept ##
 FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu een reggisseur bent die een team zoekt, een acteur die met een project wil helpen of een editor, cameraman of geluidsman op zoek naar een leuk project. Op onze site match je gemakkelijk met projecten die bij jouw skills en ambities passen.
 
+
+
 # Week 4 - 02-03 #
-## Wireframes ##
 
-### Home / matching pagina ###
+## Gebruikers Belangen
+1. De gebruiker wilt een passende crew vinden op basis van bepaalde filters die aanpassen op zijn of haar project.
+2. De gebruiker wilt dit simpel en binnen enkele eenvoudige stappen kunnen doen.
+3. De gebruiker wilt overzichtelijk informatie over wie hij op de website ziet of mee "matched".
+4. De gebruiker wilt kunnen aangeven aan welke films of projecten die heeft meegewerkt om zo een portfolio achtig profiel op te zetten.
+5. De gebruiker wilt direct contact kunnen opnemen met degenen met wie die matched op de website.
+6. De gebruiker wilt duidelijk zien dat de gekozen crew op de juiste data beschikbaar is.
+7. De gebruiker wilt de website ook goed kunnen gebruiken wanneer deze een aandoening of beperking heeft of bijvoorbeeld slechtziend of doof is.
 
-<img src="https://github.com/user-attachments/assets/49303f38-0f3e-44c8-8ae1-7f48224474b0" alt="matching pagina" width="500">
+## Technische Analyse
+- upload systeem (portfolio opzetten)
+- Filter systeem (Zoeken naar crew)
+- Matchen.
+- Inloggen.
+- Registreren.
 
+### Libraries
+- Multer
+- Slug
+- Swiper to be continued..
+- Validator
+- Bycrypt
 
-<img width="150" alt="matching pagina-1" src="https://github.com/user-attachments/assets/1ac626e3-5406-4b41-ba09-7da36da78495" />
-
-## Job Stories:
-### Wietse
+## Job Stories
+**Wietse**
 1. 
 _Wanneer ik:_ Een profiel aanmaak,
 _Dan wil ik:_ Projecten waar ik aan gewerkt heb kunnen toevoegen,
@@ -131,7 +146,7 @@ _Wanneer ik:_ Zie dat een film waar ik aan heb gewerkt op de website staat,
 _Dan wil ik:_ deze kunnen toevoegen of "claimen" aan mijn profiel/portfolio
 _Zodat ik:_ Niet handmatig alles aan mijn portfolio hoef toe te voegen.
 
-### Anna Pari
+**Anna Pari**
 7.
 _Wanneer ik:_ een crewlid heb die zich op het laatste moment ziek meldt, 
 _Dan wil ik:_ direct kunnen zien welke mensen er nu in de buurt beschikbaar zijn,
@@ -162,7 +177,7 @@ _Wanneer ik:_ in het donker de website bekijk,
 _Dan wil ik:_  een dark mode,
 _Zodat ik:_ de website nog steeds goed kan zien.
 
-### Sarah
+**Sarah**
 13.
 _Wanneer ik:_ mee wil doen aan een project,
 _Dan wil ik:_ duidelijk zien aan wat ik ga werken,
@@ -188,30 +203,16 @@ _Wanneer ik:_ zowel bijvoorbeeld de acteur als de filmmaker interesse hebben,
 _Dan wil ik:_ dat er een match ontstaat,
 _Zodat ik:_ contact op kan nemen.
 
-## Gebruikers Belangen:
-1. De gebruiker wilt een passende crew vinden op basis van bepaalde filters die aanpassen op zijn of haar project.
-2. De gebruiker wilt dit simpel en binnen enkele eenvoudige stappen kunnen doen.
-3. De gebruiker wilt overzichtelijk informatie over wie hij op de website ziet of mee "matched".
-4. De gebruiker wilt kunnen aangeven aan welke films of projecten die heeft meegewerkt om zo een portfolio achtig profiel op te zetten.
-5. De gebruiker wilt direct contact kunnen opnemen met degenen met wie die matched op de website.
-6. De gebruiker wilt duidelijk zien dat de gekozen crew op de juiste data beschikbaar is.
-7. De gebruiker wilt de website ook goed kunnen gebruiken wanneer deze een aandoening of beperking heeft of bijvoorbeeld slechtziend of doof is.
+**Noah**
 
-# Technische Analise:
-- upload systeem (portfolio opzetten)
-- Filter systeem (Zoeken naar crew)
-- Matchen.
-- Inloggen.
-- Registreren.
 
-### Libraries:
-- Multer
-- Slug
-- Swiper
-to be continued..
+## Wireframes ##
+### Home / matching pagina ###
 
-Validator:
-- Bycrypt
+<img src="https://github.com/user-attachments/assets/49303f38-0f3e-44c8-8ae1-7f48224474b0" alt="matching pagina" width="500">
+
+
+<img width="150" alt="matching pagina-1" src="https://github.com/user-attachments/assets/1ac626e3-5406-4b41-ba09-7da36da78495" />
 
 
 
