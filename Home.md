@@ -265,14 +265,14 @@ _Data modelling: welke soorten objecten wil je opslaan in de database? Misschien
 <img width="500" alt="Anna - Profielpagina edit" src="https://github.com/user-attachments/assets/6922e58c-7666-4217-a634-39a1669f9f53" />
 
 ### Wietse: Account aanmaken / Login ###
-<img width="1440" height="935" alt="Wietse - Account aanmaken" src="https://github.com/user-attachments/assets/d8a280f7-ce91-4374-ab39-7ef7812e61e4" />
+<img width="1440" alt="Wietse - Account aanmaken" src="https://github.com/user-attachments/assets/d8a280f7-ce91-4374-ab39-7ef7812e61e4" />
 
-<img width="1440" height="935" alt="Wietse - Account aanmaken stap 2" src="https://github.com/user-attachments/assets/031e8e71-6eab-40ea-908c-ebd8a25af0e3" />
+<img width="1440" alt="Wietse - Account aanmaken stap 2" src="https://github.com/user-attachments/assets/031e8e71-6eab-40ea-908c-ebd8a25af0e3" />
 
-<img width="1440" height="935" alt="Wietse - Account aanmaken stap 3" src="https://github.com/user-attachments/assets/b4d04143-92b8-41ba-a1e3-293e7ed64604" />
+<img width="1440" alt="Wietse - Account aanmaken stap 3" src="https://github.com/user-attachments/assets/b4d04143-92b8-41ba-a1e3-293e7ed64604" />
 
-<img width="1440" height="935" alt="Wietse - Login" src="https://github.com/user-attachments/assets/83d315bc-59dd-4cf6-bfec-9759e6d6173c" />
+<img width="1440" alt="Wietse - Login" src="https://github.com/user-attachments/assets/83d315bc-59dd-4cf6-bfec-9759e6d6173c" />
 
 ### Wietse: Huidige Matches / projecten ###
-<img width="1440" height="935" alt="matches individueel" src="https://github.com/user-attachments/assets/b7cdf1a8-3856-475f-b22f-43340e6e1799" />
-<img width="1440" height="935" alt="matches individueel" src="https://github.com/user-attachments/assets/b7cdf1a8-3856-475f-b22f-43340e6e1799" />
+<img width="1440" alt="matches individueel" src="https://github.com/user-attachments/assets/b7cdf1a8-3856-475f-b22f-43340e6e1799" />
+<img width="1440" alt="matches individueel" src="https://github.com/user-attachments/assets/b7cdf1a8-3856-475f-b22f-43340e6e1799" />
