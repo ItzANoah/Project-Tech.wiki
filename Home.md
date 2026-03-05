@@ -220,6 +220,20 @@ _Zodat ik:_ contact op kan nemen.
 _Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken._
 
 ## Requirements list ##
+* De website is goed beveiligd
+* Data wordt veilig opgeslagen
+* Er wordt geen onnodige data gevraagd
+* De website is gebruiksvriendelijk
+* Gebruikers kunnen een profiel aanmaken met voorkeuren
+* Gebruikers kunnen met andere matchen 
+* Gebruikers kunnen hun profiel aanpassen
+* Gebruikers kunnen hun portfolio uploaden
+* Gebruikers kunnen inloggen
+* Gebruikers kunnen matchen
+* 
+
+
+
 _https://cmdmethods.nl/cards/stepping-stones/requirements-list_
 
 ## Uitwerken van het concept ##
