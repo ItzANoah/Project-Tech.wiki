@@ -88,7 +88,8 @@ We hebben ons toen verdiept in de twee concepten en bij beiden besproken wat voo
 FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu een regisseur bent die een team zoekt, een acteur die met een project wil helpen of een editor, cameraman of geluidsman op zoek naar een leuk project. Op onze site match je gemakkelijk met projecten die bij jouw skills en ambities passen.
 
 Er zijn verschillende manieren om een match te maken. Een van onze idee is een swipe systeem wat je ook terug ziet in de app Tinder, waarbij gebruikers dan dus door projecten of profielen kunnen gaan swipen. Als ze allebei geïnteresseerd zijn ontstaat er een match. Een andere optie is een systeem gebaseerd op bijvoorbeeld skills en ervaring (dus filteren en sorteren), de website geeft dan aan wie of welke projecten goed bij jou passen. 
-<img width="100" alt="Afbeelding tinder swipen" src="https://github.com/user-attachments/assets/28d86684-9c81-4d7f-a812-6f2c145f9457" />
+
+<img height="100" alt="Afbeelding tinder swipen" src="https://github.com/user-attachments/assets/28d86684-9c81-4d7f-a812-6f2c145f9457" />
 
 
 ### Doelgroep ###
