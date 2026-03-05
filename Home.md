@@ -123,9 +123,68 @@ _Zodat ik:_ Hierop kan reageren om efficiënter mijn project te gaan plannen.
 
 5.
 _Wanneer ik:_ Zie dat een film waar ik aan heb gewerkt op de website staat, 
-_Dan wil ik:_ Dan wil ik deze kunnen toevoegen of "claimen" aan mijn profiel/portfolio
+_Dan wil ik:_ deze kunnen toevoegen of "claimen" aan mijn profiel/portfolio
 _Zodat ik:_ Niet handmatig alles aan mijn portfolio hoef toe te voegen.
 
+6.
+_Wanneer ik:_ Zie dat een film waar ik aan heb gewerkt op de website staat, 
+_Dan wil ik:_ deze kunnen toevoegen of "claimen" aan mijn profiel/portfolio
+_Zodat ik:_ Niet handmatig alles aan mijn portfolio hoef toe te voegen.
+
+7.
+_Wanneer ik:_ een crewlid heb die zich op het laatste moment ziek meldt, 
+_Dan wil ik:_ direct kunnen zien welke mensen er nu in de buurt beschikbaar zijn,
+_Zodat ik:_ geen vertraging oploop en geld verspil.
+
+8.
+_Wanneer ik:_ een project heb met een unieke stijl, 
+_Dan wil ik:_ de portfolio's kunnen filteren op specifieke genres of technieken,
+_Zodat ik:_ iemand vind die bij mijn visie voor dit project past.
+
+9.
+_Wanneer ik:_ overweeg om een freelancer in te huren die ik nog niet ken,
+_Dan wil ik:_ recensies of aanbevelingen van eerdere regisseurs kunnen lezen,
+_Zodat ik:_ zeker weet dat ze professioneel en prettig zijn op de set.
+
+10.
+_Wanneer ik:_ een onafhankelijke film met een beperkt budget wil maken,
+_Dan wil ik:_ crewleden kunnen filteren op basis van hun ervaring en tarief,
+_Zodat ik:_ een team kan samenstellen dat ik kan betalen.
+
+11.
+_Wanneer ik:_ een geluidsman of cameraman zoek,
+_Dan wil ik:_ direct kunnen zien welke eigen apparatuur zij meebrengen,
+_Zodat ik:_ weet of ik nog extra gear moet huren bij een verhuurbedrijf.
+
+12.
+_Wanneer ik:_ in het donker de website bekijk,
+_Dan wil ik:_  een dark mode,
+_Zodat ik:_ de website nog steeds goed kan zien.
+
+13.
+_Wanneer ik:_ mee wil doen aan een project,
+_Dan wil ik:_ duidelijk zien aan wat ik ga werken,
+_Zodat ik:_ zodat ik mij alvast kan voorbereiden.
+
+14.
+_Wanneer ik:_ reageer op een rol,
+_Dan wil ik:_ wil ik weten wie de maker van het project is,
+_Zodat ik:_ zodat ik vertrouwen heb in het project.
+
+15.
+_Wanneer ik:_ projecten bekijk,
+_Dan wil ik:_ wil ik kunnen zien waar en wanneer er gefilmd wordt,
+_Zodat ik:_ weet of ik mee kan doen.
+
+16.
+_Wanneer ik:_ een profiel bekijk,
+_Dan wil ik:_ snel basis informatie zien zoals leeftijd, ervaring en foto's,
+_Zodat ik:_ an beoordelen of iemand geschikt is.
+
+17.
+_Wanneer ik:_ zowel bijvoorbeeld de acteur als de filmmaker interesse hebben,
+_Dan wil ik:_ dat er een match ontstaat,
+_Zodat ik:_ contact op kan nemen.
 
 ## Gebruikers Belangen:
 1. De gebruiker wilt een passende crew vinden op basis van bepaalde filters die aanpassen op zijn of haar project.
