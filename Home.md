@@ -85,7 +85,13 @@ We hebben ons toen verdiept in de twee concepten en bij beiden besproken wat voo
 # Week 3 - 16-02 #
 
 ## FilmCrew Concept ##
-FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu een reggisseur bent die een team zoekt, een acteur die met een project wil helpen of een editor, cameraman of geluidsman op zoek naar een leuk project. Op onze site match je gemakkelijk met projecten die bij jouw skills en ambities passen.
+FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu een regisseur bent die een team zoekt, een acteur die met een project wil helpen of een editor, cameraman of geluidsman op zoek naar een leuk project. Op onze site match je gemakkelijk met projecten die bij jouw skills en ambities passen.
+
+Er zijn verschillende manieren om een match te maken. Een van onze idee is een swipe systeem wat je ook terug ziet in de app Tinder, waarbij gebruikers dan dus door projecten of profielen kunnen gaan swipen. Als ze allebei geïnteresseerd zijn ontstaat er een match. Een andere optie is een systeem gebaseerd op bijvoorbeeld skills en ervaring (dus filteren en sorteren), de website geeft dan aan wie of welke projecten goed bij jou passen. 
+<img width="100" alt="Afbeelding tinder swipen" src="https://github.com/user-attachments/assets/28d86684-9c81-4d7f-a812-6f2c145f9457" />
+
+
+### Doelgroep ###
 
 
 
@@ -116,6 +122,7 @@ FilmCrew is de website waar filmakers, acteurs en crews elkaar vinden! Of je nu 
 
 ## Job Stories
 **Wietse**
+
 1. 
 _Wanneer ik:_ Een profiel aanmaak,
 _Dan wil ik:_ Projecten waar ik aan gewerkt heb kunnen toevoegen,
@@ -147,6 +154,7 @@ _Dan wil ik:_ deze kunnen toevoegen of "claimen" aan mijn profiel/portfolio
 _Zodat ik:_ Niet handmatig alles aan mijn portfolio hoef toe te voegen.
 
 **Anna Pari**
+
 7.
 _Wanneer ik:_ een crewlid heb die zich op het laatste moment ziek meldt, 
 _Dan wil ik:_ direct kunnen zien welke mensen er nu in de buurt beschikbaar zijn,
@@ -178,6 +186,7 @@ _Dan wil ik:_  een dark mode,
 _Zodat ik:_ de website nog steeds goed kan zien.
 
 **Sarah**
+
 13.
 _Wanneer ik:_ mee wil doen aan een project,
 _Dan wil ik:_ duidelijk zien aan wat ik ga werken,
