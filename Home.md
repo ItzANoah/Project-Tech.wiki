@@ -216,6 +216,32 @@ _Dan wil ik:_ dat er een match ontstaat,
 _Zodat ik:_ contact op kan nemen.
 
 **Noah**
+
+18.
+_Wanneer ik:_ een project bekijk, 
+_Dan wil ik:_ de mogelijkheid om te kunnen kijken naar wie eraan werkt, 
+_Zodat ik:_ mij kan verdiepen in de collega’s en kan beredeneren van wat voor niveau deze film is.
+
+19. 
+_Wanneer ik:_ een project bekijk, 
+_Dan wil ik:_ weten wat voor vacatures zij nu open hebben zonder te hoeven terugkoppelen naar de vorige pagina, 
+_Zodat ik:_ mij gelijk kan aanmelden na het inlezen.
+
+20.
+_Wanneer ik:_ een project online zet, 
+_Dan wil ik:_ zelf kunnen aangeven aan welke projecten ons team nog meer heeft gewerkt, 
+_Zodat ik:_ films van het zelfde niveau kan plaatsen om de mogelijke werknemers een goed idee te geven van de kwaliteit van het aankomende project. 
+
+21.
+_Wanneer ik:_ een project online plaats , 
+_Dan wil ik:_ de mogelijkheid om de bouwtekeningen en dus verre schetsen te kunnen laten zien, 
+_Zodat ik:_ mijn mogelijke werknemers een goed beeld kan geven van het film idee. 
+
+22. 
+_Wanneer ik:_ een tekst plaats op mijn project pagina, 
+_Dan wil ik:_ dit altijd kunnen wijzigingen in het geval van veranderingen of fouten, 
+_Zodat ik:_ altijd de informatie zo up to date heb als kan. 
+
 ### Conclusie ###
 _Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken._
 
