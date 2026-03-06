@@ -305,6 +305,6 @@ _Data modelling: welke soorten objecten wil je opslaan in de database? Misschien
 
 
 ## Wireflow ##
-<img width="1000" alt="Wireflow" src="https://github.com/user-attachments/assets/d25422b3-f74f-41ab-8f60-9be979821ec0" />
+<img width="2000" alt="Wireflow" src="https://github.com/user-attachments/assets/d25422b3-f74f-41ab-8f60-9be979821ec0" />
 
 
