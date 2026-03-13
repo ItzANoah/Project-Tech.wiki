@@ -20,7 +20,7 @@ Communiceer ik duidelijk genoeg over waar ik mee bezig ben?
 
 We hebben afgelopen week met z’n alle vooral gewerkt aan het afkrijgen van onze wireframes en het opzetten van de volledig werkende repository. Hierbij hebben we de rollen onderverdeeld wie welke schermen maakt. Ik heb gewerkt aan de profiel pagina van de crew. We missen nu nog een scherm waar je de sollicitanten kan goedkeuren. 
 
-Verbeelden en conceptualiseren
+## Verbeelden en conceptualiseren ##
 
 De belangen van onze gebruikers die wij hebben verwerkt is de mogelijkheid om met je creaties en portfolio te kunnen kijken en aanmelden voor werkzaamheden in jouw vakgebied. We hebben het design aangepast om een film uitstraling te geven. Ik heb zelf gesproken met iemand die ik ken en zelf mogelijk opzoek is naar een crew aan de hand van haar cv. Ik heb haar gevraagd wat ze graag zou willen kunnen delen en wat ze zou willen hebben/weten qua informatie van een mogelijke crew. 
 
