@@ -7,3 +7,9 @@ Binnen ons groepje neem ik een actieve houding aan. Ik probeer altijd duidelijk 
 * Hoe ervaren jullie mijn communicatie binnen het team?
 * Wat is volgens jullie een punt waarop ik mijn samenwerking nog kan verbeteren?
 * Denken jullie dat er nog verbeterpunten zijn bij het uitwerken van het prototype/code
+
+### Verbeelden en conceptualiseren ###
+We hebben veel gekeken naar wat de gebruiker zou willen en welke belangen diegene heeft. We hebben dit gedaan op basis van job stories die we samengesteld hebben. Zo hebben we ook tijdens het maken van de wireframes bedacht wat goed is voor de gebruikers. We willen het makkelijk maken voor gebruikers, zo kan je bijvoorbeeld alles aanpassen in je profiel, worden er suggesties voor matches aangegeven en kun je je voorkeuren doorgeven.
+
+### Prototype en uitwerken ###
+We hebben sinds vorige week alles af qua design en stijlblad. We zijn vervolgens gaan bespreken en gaan kijken wat we nog samen konden opzetten aan code. Dit was goed gelukt, vanaf deze week zijn we dus hard aan de slag met onze eigen functionaliteiten en branches.
