@@ -2,9 +2,11 @@
 
 Vinden jullie dat ik genoeg input geeft?
 
-Ben ik betrokken genoeg bij het project?
+Wauw, het verschilt per onderwerp. Meer dat het natuurlijker komt. Het mag meer maar het is niet te weinig. Als je input geeft is het goede impit. Soms lijkt het alsof je heel moe bent.
 
 Zijn er dingen die ik kan verbeteren in de communicatie?
+
+Gaat goed.
 
 ## **Orienteren en begrijpen**
 
