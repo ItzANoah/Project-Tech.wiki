@@ -10,13 +10,19 @@ In ons groepje probeer ik vaak naar de mening van andere te vragen zodat iederee
 
 ## Feedbackvragen ## 
 
-Wat is één ding dat ik volgens jullie zou kunnen verbeteren in mijn manier van samenwerken?
+### Wat is één ding dat ik volgens jullie zou kunnen verbeteren in mijn manier van samenwerken? 
+Beter opletten met wekker goed zetten in combinatie met laat in de avond werken, zodra dit niet uitkomt beter communiceren.
+Als ik probeer mensen erbij te betrekken komt het aanvallend over, stel eerder vragen betrek ze eerder in het process. 
 
-Vinden jullie dat ik mijn taken op tijd afkrijg en de afspraken nakom?
+### Vinden jullie dat ik mijn taken op tijd afkrijg en de afspraken nakom?
+ja, taken worden netjes optijd afgemaakt. 
 
-Communiceer ik duidelijk genoeg over waar ik mee bezig ben?
+### Communiceer ik duidelijk genoeg over waar ik mee bezig ben?
+ja, duidelijk aangegeven wat je aan het doen bent.
 
-Hebben jullie last van mijn gedrag, hoe ik vraag luchtig ben en andere probeer te laten lachen?
+### Hebben jullie last van mijn gedrag, hoe ik vaak luchtig ben en andere probeer te laten lachen?
+Gezellig en goeie sfeer, het moet duidelijk zijn dat het luchtig is en goed bedoeld is maar je kan ook serieus zijn dus het is een fijne afwisseling.
+
 
 ## Oriënteren en begrijpen ## 
 
