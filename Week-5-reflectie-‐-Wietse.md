@@ -1,6 +1,9 @@
 ## Feedback vragen:
 - Verwachtte of hebben jullie meer communicatie van mij nodig? zijn er over het algemeen dingen qua feedback over mijn communicatie?
+communicatie wordt positief ontvangen, helpt doordat we vaak samen zitten, wordt goed opgepakt.
 - Zijn mijn taken eerlijk verdeeld? doe ik minder in jullie gevoel, of juist veel?
+niet perse, maar ik doe andere dingen, ik doe vooral minder grote dingen.
+ik kan iets meer kleine onderdelen als een carrousel maken.
 
 ## Oriënteren en begrijpen:
 vorige week was vooral het verduidelijken van het concept op basis van de feedback die we kregen. Daarnaast zijn we veel bezig geweest met de wireframes, zodat we een duidelijk startpunt hadden voor onze frontend.
