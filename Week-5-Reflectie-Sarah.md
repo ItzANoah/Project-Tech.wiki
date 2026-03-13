@@ -2,8 +2,8 @@ Binnen ons groepje neem ik een actieve houding aan. Ik probeer altijd duidelijk 
 
 
 ## Feedbackvragen ##
-Vinden jullie dat onze wireframes en ontwerpen duidelijk laten zien hoe de website gaat werken?
-Hebben jullie het gevoel dat ik actief bijdraag aan het teamproces?
-Hoe ervaren jullie mijn communicatie binnen het team?
-Wat is volgens jullie een punt waarop ik mijn samenwerking nog kan verbeteren?
-Denken jullie dat er nog verbeterpunten zijn bij het uitwerken van het prototype/code
+* Vinden jullie dat onze wireframes en ontwerpen duidelijk laten zien hoe de website gaat werken?
+* Hebben jullie het gevoel dat ik actief bijdraag aan het teamproces?
+* Hoe ervaren jullie mijn communicatie binnen het team?
+* Wat is volgens jullie een punt waarop ik mijn samenwerking nog kan verbeteren?
+* Denken jullie dat er nog verbeterpunten zijn bij het uitwerken van het prototype/code
