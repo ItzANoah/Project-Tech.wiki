@@ -16,6 +16,8 @@ Vinden jullie dat ik mijn taken op tijd afkrijg en de afspraken nakom?
 
 Communiceer ik duidelijk genoeg over waar ik mee bezig ben?
 
+Hebben jullie last van mijn gedrag, hoe ik vraag luchtig ben en andere probeer te laten lachen?
+
 ## Oriënteren en begrijpen ## 
 
 We hebben afgelopen week met z’n alle vooral gewerkt aan het afkrijgen van onze wireframes en het opzetten van de volledig werkende repository. Hierbij hebben we de rollen onderverdeeld wie welke schermen maakt. Ik heb gewerkt aan de profiel pagina van de crew. We missen nu nog een scherm waar je de sollicitanten kan goedkeuren. 
