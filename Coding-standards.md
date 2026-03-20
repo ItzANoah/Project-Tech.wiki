@@ -1,7 +1,9 @@
-** BEM **
+**BEM**
+
 Voor het schrijven class namen hebben wij gekozen om het principe van BEM (Block, element, modifier) te gebruiken. Doordat wij dit gebruiken snappen wij elkaars classnamen, kun je het goed hergebruiken en is het voor iedereen sneller duidelijk.
 
 https://getbem.com/introduction/
+
 https://bem-cheat-sheet.9elements.com/
 
 **Clean Code**
