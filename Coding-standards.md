@@ -1,3 +1,9 @@
+** BEM **
+Voor het schrijven class namen hebben wij gekozen om het principe van BEM (Block, element, modifier) te gebruiken. Doordat wij dit gebruiken snappen wij elkaars classnamen, kun je het goed hergebruiken en is het voor iedereen sneller duidelijk.
+
+https://getbem.com/introduction/
+https://bem-cheat-sheet.9elements.com/
+
 **Clean Code**
 
 Wij hebben gekeken naar verschillende coding standards en hebben gekozen om met _Clean Code (Ryan McDermott)_ te werken. Hoe de code wordt geschreven voelt voor ons logisch en goed aan en daarom willen we graag deze methode hanteren in ons project.
