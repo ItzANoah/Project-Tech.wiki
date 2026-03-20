@@ -6,12 +6,12 @@
 * 
 
 ## Feedback van team ??
-- Noah:
+-- Noah:
 * onder bij open sollicitaties, valt niet genoeg op op de site. zou meer informatie over de sollicitatie zelf moeten kunnen zien.
 * zou veel planning verschil tussen functies kunnen zitten, kan beter uitgelicht worden.
 * de kaarten in de carousel zijn te krap op elkaar, niet genoeg marges.
 
-- Sarah:
+-- Sarah:
 * optie zou zijn: dat je per type profiel verschillende filters krijgt.
 * filter - meer onderscheid tussen filters. als je naar iets specifieks zoekt wil je die informatie sneller kunnen zien zoals bijvoorbeeld subgenres.
 * carousel om te kijken naar banen miss niet gebruiksvriendelijk. kan kijken naar 2 naast elkaar en in kolommen.
@@ -20,7 +20,7 @@
 
 * verschillende opties maken en feedback naar vragen.
 
-- Anna-Pari:
+-- Anna-Pari:
 * mooie naam
 * filter zijn verschillende kleuren, ff kiezen welke - geel?
 * eigen film toevoegen?
@@ -30,7 +30,7 @@
 * kijken naar wat voor informatie dat dan zou zijn.
 * 
 
-- Wietse
+-- Wietse
 * Feedback login pagina, partials
 * Sterretjes van verplicht
 * Hou je bij wanneer je je leeftijd invoert, dus als je ouder wordt het aanpast
