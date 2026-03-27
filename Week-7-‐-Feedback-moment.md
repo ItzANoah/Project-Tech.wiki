@@ -1,1 +1,9 @@
-week 7
+# Feedback
+
+## Noah
+
+## Sarah
+
+## Wietse
+
+## Anna Pari
