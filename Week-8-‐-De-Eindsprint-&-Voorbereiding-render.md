@@ -1,0 +1,3 @@
+In week 8 zijn we officieel begonnen aan de laatste fase van het project. De focus lag op het het finetunen, debuggen en perfectioneren van de bestaande functionaliteiten. Iedereen was gedurende deze week zeer geconcentreerd en druk bezig op zijn of haar eigen branch om de laatste lootjes te leggen aan de individuele pagina's en de bijbehorende backend-logica.
+
+Ondanks de hoge werkdruk op de individuele branches, hebben we de fysieke lessen optimaal benut. We hebben daarin elkaar laten zien wat de huidige status was van onze onderdelen. Ook hebben we elkaar geholpen waar iemand vastliep met mongoDB-queries of de CSS-layout. Het was met elkaar meekijken en alles afmaken. 
