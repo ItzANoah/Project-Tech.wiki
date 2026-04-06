@@ -1,4 +1,4 @@
-## ## Introductie & Teamrol
+## Introductie & Teamrol ##
 
 Binnen ons team zie ik mezelf als een proactieve en kritische ontwerper/ontwikkelaar. Mijn focus lag dit project op de Crew-Profile pagina. 
 Ik heb tijdens deze samenwerking veel geprobeerd de mening van anderen te peilen. Voor mij is het essentieel dat iedereen een gelijkwaardige stem heeft in het eindresultaat. Ik vraag daarom actief om feedback op mijn werk en ben zelf ook kritisch naar mijn teamgenoten. Ik geloof dat deze kritische houding de kwaliteit van ons product verbetert en ons dwingt om elke ontwerpkeuze goed te onderbouwen.
