@@ -33,7 +33,7 @@ Methode: Think-Aloud (Hardop denken tijdens navigatie)
 ### Doel van de test
 Controleren of een potentiële gebruiker (iemand die werk zoekt in de filmwereld) intuïtief haar weg kan vinden op de projectpagina en of de vacature-sectie duidelijk genoeg is om op te solliciteren.
 
-###Scenario & Taken###
+### Scenario & Taken
 Ik heb de testpersoon de volgende opdrachten gegeven zonder uitleg vooraf:
 
 "Bekijk het project en vertel me wat voor sfeer het uitstraalt."
@@ -44,7 +44,7 @@ Ik heb de testpersoon de volgende opdrachten gegeven zonder uitleg vooraf:
 
 "Stel je voor dat je de eigenaar bent, voeg een nieuwe vacature toe."
 
-###Observaties & Feedback###
+### Observaties & Feedback
 
 ****De Layout**** 
 
@@ -64,7 +64,7 @@ Megan: "__De knop mag wel iets meer kleur en wat groter. Nu lijkt het een beetje
 
 Observatie: Het toevoegen van een beroep via de "Plus-kaart" werd direct begrepen, maar ze wist niet zeker of het opgeslagen was omdat er geen bevestiging kwam.
 
-###Verwerking van de Feedback###
+### Verwerking van de Feedback
 Op basis van deze test heb ik de volgende wijzigingen direct doorgevoerd in de code:
 
 Grid-layout: Ik heb de applicationCarousel.js omgebouwd naar een grid-systeem met 2 kolommen. Hierdoor zijn alle vacatures direct zichtbaar zonder te scrollen.
@@ -75,6 +75,6 @@ Feedback-loops: Ik heb JavaScript alerts en visuele statussen ("Verzoek verstuur
 
 Marges: De kaarten stonden te krap op elkaar; ik heb de gap in de CSS-grid verhoogd.
 
-###Reflectie op de test###
+### Reflectie op de test
 
 Door deze test met een echte "user" (iemand uit de filmrichting) te doen, kwam ik erachter dat mijn eigen voorkeur voor een carousel (omdat het 'mooi' was) niet matchte met de functionele behoefte van de gebruiker. Dit heeft de bruikbaarheid van mijn crew-profile pagina verbeterd.
