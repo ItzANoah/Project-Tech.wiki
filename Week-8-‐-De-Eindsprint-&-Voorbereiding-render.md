@@ -1,3 +1,5 @@
 In week 8 zijn we officieel begonnen aan de laatste fase van het project. De focus lag op het het finetunen, debuggen en perfectioneren van de bestaande functionaliteiten. Iedereen was gedurende deze week zeer geconcentreerd en druk bezig op zijn of haar eigen branch om de laatste lootjes te leggen aan de individuele pagina's en de bijbehorende backend-logica.
 
 Ondanks de hoge werkdruk op de individuele branches, hebben we de fysieke lessen optimaal benut. We hebben daarin elkaar laten zien wat de huidige status was van onze onderdelen. Ook hebben we elkaar geholpen waar iemand vastliep met mongoDB-queries of de CSS-layout. Het was met elkaar meekijken en alles afmaken. 
+
+Naast het coderen zijn we deze week gestart met het opzetten van de Design Rationale en hebben we een begin gemaakt aan onze deployment via render. In de DR leggen we de onderbouwing vast van al onze ontwerpkeuzes. We vertalen hier de feedback van de gebruikerstesten naar een onderbouwd document dat laat zien waarom ons product eruitziet en werkt zoals het doet. Ook hebben we dus voorbereid op deployment. We hebben een start gemaakt met het koppelen van onze GitHub repository aan Render.
