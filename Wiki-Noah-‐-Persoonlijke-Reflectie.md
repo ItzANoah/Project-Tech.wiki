@@ -30,7 +30,7 @@ Testpersoon: Megan (Vriendin van Noah) Media and Culture student
 
 Methode: Think-Aloud (Hardop denken tijdens navigatie)
 
-###Doel van de test###
+###Doel van de test
 Controleren of een potentiële gebruiker (iemand die werk zoekt in de filmwereld) intuïtief haar weg kan vinden op de projectpagina en of de vacature-sectie duidelijk genoeg is om op te solliciteren.
 
 ###Scenario & Taken###
